@@ -1,0 +1,14 @@
+# IP 上报程序配置文件
+# 修改后 5 秒内自动重载，无需重启
+
+# Spring Boot 上报接口地址
+server_url: "http://your-server.com/api/ip-report"
+
+# 自定义客户端名称（留空则使用主机名）
+client_name: ""
+
+# IP 检测间隔，单位秒，默认 300（5 分钟）
+report_interval: 300
+
+# 无变化时心跳间隔，单位秒，默认 1800（30 分钟）
+heartbeat_interval: 1800
